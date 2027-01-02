@@ -18,7 +18,8 @@ const monitorSchema = new mongoose.Schema(
         intervalSeconds: {
             type: Number,
             default: 300,
-            min: 30
+            min: 30,
+            max: 2147483647
         },
 
         timeoutMs: {
@@ -27,6 +28,8 @@ const monitorSchema = new mongoose.Schema(
             min: 1000,
             max: 30000
         },
+
+        deletedAt: { type: Date, default: null },
 
         isActive: {
             type: Boolean,

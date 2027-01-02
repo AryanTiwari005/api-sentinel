@@ -43,7 +43,8 @@ const checkSchema = new mongoose.Schema(
 
 checkSchema.index({
     monitorId: 1,
-    checkedAt: -1
+    checkedAt: -1,
+    _id: -1
 });
 
 export default mongoose.model("Check", checkSchema);

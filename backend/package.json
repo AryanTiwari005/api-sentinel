@@ -6,6 +6,8 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "nodemon src/server.js",
+    "test:check": "node scripts/test-check.js",
+    "test:api": "node scripts/test-api.js",
     "test:monitor": "node scripts/test-monitor.js"
   },
   "keywords": [],

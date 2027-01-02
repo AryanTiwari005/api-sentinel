@@ -8,6 +8,8 @@ if (config.nodeEnv === "development") {
     targets.set("local-missing", `${baseUrl}/missing`);
 }
 
+export const isApprovedTarget = key => targets.has(key);
+
 export function getTargetUrl(targetKey) {
     if (!targets.has(targetKey)) {
         throw new Error("Unknown monitoring target");
